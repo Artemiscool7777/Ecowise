@@ -1,3 +1,4 @@
+/*Artem*/
 h1 {
 	background-color:#245C48;
 	color: #FFFFFF;
@@ -124,6 +125,7 @@ body {
 	padding: 8px 18px;
 	font-weight: 600;
 	text-decoration: none;
+	display: inline-block;
 }
 .nav-linktwo:hover {
 	background-color: #82ab79;
