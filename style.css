@@ -45,11 +45,11 @@ body {
 }
 .title {
 	font-weight: 700;
-	font-size: 2.2rem; //*1rem is 16px and 2.2rem equals to 35.2px*//
+	font-size: 2.2rem; /*1rem is 16px and 2.2rem equals to 35.2px*/
 	margin-bottom: 15px;
 }
 .text {
-	font-size: 1.05rem; //*1.05rem is 16.8px*//
+	font-size: 1.05rem; /*1.05rem is 16.8px*/
 	line-height: 1.6;
 	margin: 0;
 }
@@ -133,3 +133,4 @@ body {
 }
 .text-center {
 	color:black;
+}
